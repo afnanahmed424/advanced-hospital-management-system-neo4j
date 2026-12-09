@@ -1,0 +1,15 @@
+{
+  "departments": 10,
+  "doctors": 60,
+  "patients": 500,
+  "appointments": 2500,
+  "completed_appointments": 2127,
+  "diagnoses": 2127,
+  "medicines": 80,
+  "prescriptions": 4674,
+  "lab_tests": 2111,
+  "pending_lab_tests": 656,
+  "rooms": 80,
+  "admissions": 320,
+  "currently_admitted": 17
+}

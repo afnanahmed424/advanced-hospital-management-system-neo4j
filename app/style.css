@@ -1,0 +1,54 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef3f1;
+  color: #1d2a26;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 28px 6%;
+  background: #14524a;
+  color: white;
+}
+
+h1 { margin: 0 0 6px; font-size: 30px; }
+header p { margin: 0; color: #d7e8e2; }
+.badge { border: 1px solid #9fc4ba; padding: 7px 10px; border-radius: 20px; white-space: nowrap; }
+
+main { width: min(1180px, 92%); margin: 24px auto; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px; }
+.stat, .panel { background: white; border: 1px solid #d5dfda; border-radius: 8px; }
+.stat { padding: 18px; }
+.stat strong { display: block; font-size: 28px; color: #14524a; }
+.stat span { color: #5d6d67; }
+.panel { padding: 20px; margin-bottom: 18px; }
+.panel h2 { margin-top: 0; font-size: 20px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.search-row { display: flex; gap: 10px; margin-bottom: 14px; }
+input, select { padding: 11px; border: 1px solid #b9c8c1; border-radius: 6px; font-size: 15px; }
+input { flex: 1; }
+.result { padding: 11px 0; border-bottom: 1px solid #e3eae6; }
+.result:last-child { border-bottom: 0; }
+.muted { color: #66756f; font-size: 14px; }
+.bar-row { display: grid; grid-template-columns: 150px 1fr 55px; gap: 10px; align-items: center; margin: 10px 0; }
+.bar { height: 12px; background: #e0eae5; border-radius: 10px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: #2b7a68; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; min-width: 680px; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e3eae6; }
+th { background: #f3f7f5; }
+footer { text-align: center; color: #66756f; padding: 10px 20px 30px; }
+
+@media (max-width: 760px) {
+  header { align-items: flex-start; flex-direction: column; }
+  .stats { grid-template-columns: 1fr 1fr; }
+  .grid { grid-template-columns: 1fr; }
+  .search-row { flex-direction: column; }
+  .bar-row { grid-template-columns: 110px 1fr 45px; }
+}

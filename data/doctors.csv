@@ -1,0 +1,61 @@
+doctor_id,name,gender,department_id,specialization,experience_years,consultation_fee,available_days
+DOC001,Dr. Faisal Mehmood,Male,DEP01,Cardiology,23,3000,Mon-Thu
+DOC002,Dr. Hira Chaudhry,Female,DEP01,Cardiology,2,2000,Wed-Sat
+DOC003,Dr. Ibrahim Dar,Male,DEP01,Cardiology,24,3000,Tue-Thu-Sat
+DOC004,Dr. Saima Khan,Female,DEP01,Cardiology,23,3000,Tue-Thu-Sat
+DOC005,Dr. Asad Siddiqui,Male,DEP01,Cardiology,7,2000,Tue-Thu-Sat
+DOC006,Dr. Ayesha Gill,Female,DEP01,Cardiology,28,1500,Mon-Wed-Fri
+DOC007,Dr. Waqas Yousaf,Male,DEP02,Neurology,23,2500,Mon-Wed-Fri
+DOC008,Dr. Fatima Ahmed,Female,DEP02,Neurology,28,3000,Tue-Thu-Sat
+DOC009,Dr. Hassan Butt,Male,DEP02,Neurology,16,1000,Wed-Sat
+DOC010,Dr. Hira Abbas,Female,DEP02,Neurology,12,3000,Tue-Thu-Sat
+DOC011,Dr. Ali Abbas,Male,DEP02,Neurology,7,3000,Mon-Wed-Fri
+DOC012,Dr. Nadia Cheema,Female,DEP02,Neurology,15,3000,Wed-Sat
+DOC013,Dr. Faisal Cheema,Male,DEP03,Orthopedics,14,3000,Mon-Wed-Fri
+DOC014,Dr. Maryam Hussain,Female,DEP03,Orthopedics,27,2000,Mon-Thu
+DOC015,Dr. Imran Chaudhry,Male,DEP03,Orthopedics,23,2000,Mon-Wed-Fri
+DOC016,Dr. Amna Akhtar,Female,DEP03,Orthopedics,12,2000,Mon-Thu
+DOC017,Dr. Waqas Gill,Male,DEP03,Orthopedics,27,3000,Tue-Thu-Sat
+DOC018,Dr. Fatima Chaudhry,Female,DEP03,Orthopedics,28,2500,Mon-Wed-Fri
+DOC019,Dr. Waqas Khan,Male,DEP04,Pediatrics,9,2500,Mon-Wed-Fri
+DOC020,Dr. Nadia Hussain,Female,DEP04,Pediatrics,26,3000,Mon-Wed-Fri
+DOC021,Dr. Adnan Akhtar,Male,DEP04,Pediatrics,7,1000,Mon-Thu
+DOC022,Dr. Ayesha Butt,Female,DEP04,Pediatrics,10,2500,Mon-Thu
+DOC023,Dr. Sajid Ahmed,Male,DEP04,Pediatrics,18,2500,Mon-Thu
+DOC024,Dr. Iqra Yousaf,Female,DEP04,Pediatrics,11,2500,Wed-Sat
+DOC025,Dr. Faisal Akhtar,Male,DEP05,Gynecology,7,2500,Mon-Thu
+DOC026,Dr. Mahnoor Hussain,Female,DEP05,Gynecology,26,1500,Mon-Wed-Fri
+DOC027,Dr. Ibrahim Yousaf,Male,DEP05,Gynecology,7,1500,Mon-Wed-Fri
+DOC028,Dr. Kiran Ahmed,Female,DEP05,Gynecology,9,3000,Mon-Wed-Fri
+DOC029,Dr. Imran Abbas,Male,DEP05,Gynecology,18,1500,Mon-Wed-Fri
+DOC030,Dr. Rabia Mehmood,Female,DEP05,Gynecology,22,1000,Tue-Thu-Sat
+DOC031,Dr. Waqas Qureshi,Male,DEP06,General Medicine,17,2500,Mon-Thu
+DOC032,Dr. Amna Dar,Female,DEP06,General Medicine,25,1500,Wed-Sat
+DOC033,Dr. Khalid Cheema,Male,DEP06,General Medicine,3,2000,Mon-Thu
+DOC034,Dr. Kiran Dar,Female,DEP06,General Medicine,24,1500,Mon-Thu
+DOC035,Dr. Waqas Mehmood,Male,DEP06,General Medicine,2,1000,Mon-Wed-Fri
+DOC036,Dr. Hira Abbas,Female,DEP06,General Medicine,10,2500,Tue-Thu-Sat
+DOC037,Dr. Yusuf Hussain,Male,DEP07,Dermatology,15,2500,Mon-Wed-Fri
+DOC038,Dr. Saima Gill,Female,DEP07,Dermatology,21,2000,Mon-Wed-Fri
+DOC039,Dr. Naveed Butt,Male,DEP07,Dermatology,20,1000,Wed-Sat
+DOC040,Dr. Iqra Gill,Female,DEP07,Dermatology,19,2000,Mon-Thu
+DOC041,Dr. Shahid Gill,Male,DEP07,Dermatology,7,1000,Tue-Thu-Sat
+DOC042,Dr. Fatima Ahmed,Female,DEP07,Dermatology,4,2500,Tue-Thu-Sat
+DOC043,Dr. Shahid Raza,Male,DEP08,Ophthalmology,24,2000,Tue-Thu-Sat
+DOC044,Dr. Sana Mehmood,Female,DEP08,Ophthalmology,27,3000,Wed-Sat
+DOC045,Dr. Sajid Cheema,Male,DEP08,Ophthalmology,5,1500,Wed-Sat
+DOC046,Dr. Uzma Akhtar,Female,DEP08,Ophthalmology,4,2500,Mon-Thu
+DOC047,Dr. Tariq Malik,Male,DEP08,Ophthalmology,23,2000,Tue-Thu-Sat
+DOC048,Dr. Maryam Aslam,Female,DEP08,Ophthalmology,11,1500,Wed-Sat
+DOC049,Dr. Imran Iqbal,Male,DEP09,ENT,2,1500,Wed-Sat
+DOC050,Dr. Hafsa Dar,Female,DEP09,ENT,17,1500,Mon-Wed-Fri
+DOC051,Dr. Sajid Yousaf,Male,DEP09,ENT,16,1500,Mon-Thu
+DOC052,Dr. Zainab Akhtar,Female,DEP09,ENT,2,2000,Mon-Thu
+DOC053,Dr. Ibrahim Hussain,Male,DEP09,ENT,24,2500,Mon-Thu
+DOC054,Dr. Noor Qureshi,Female,DEP09,ENT,6,3000,Mon-Thu
+DOC055,Dr. Hamza Qureshi,Male,DEP10,Emergency,16,2500,Tue-Thu-Sat
+DOC056,Dr. Mehwish Dar,Female,DEP10,Emergency,27,1000,Tue-Thu-Sat
+DOC057,Dr. Naveed Abbas,Male,DEP10,Emergency,24,2500,Wed-Sat
+DOC058,Dr. Ayesha Raza,Female,DEP10,Emergency,19,3000,Mon-Thu
+DOC059,Dr. Imran Khan,Male,DEP10,Emergency,12,2500,Mon-Thu
+DOC060,Dr. Sana Iqbal,Female,DEP10,Emergency,6,2500,Tue-Thu-Sat

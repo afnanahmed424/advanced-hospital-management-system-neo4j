@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hospital Management System - Neo4j</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Hospital Management System</h1>
+      <p>Advanced DBMS project using Neo4j graph database</p>
+    </div>
+    <span class="badge">Synthetic test data</span>
+  </header>
+
+  <main>
+    <section id="stats" class="stats"></section>
+
+    <section class="panel">
+      <h2>Search doctors and patients</h2>
+      <div class="search-row">
+        <input id="searchBox" type="search" aria-label="Search doctors and patients" placeholder="Type a name, department or city">
+        <select id="searchType" aria-label="Search type">
+          <option value="doctors">Doctors</option>
+          <option value="patients">Patients</option>
+        </select>
+      </div>
+      <div id="searchResults"></div>
+    </section>
+
+    <div class="grid">
+      <section class="panel">
+        <h2>Department workload</h2>
+        <div id="departments"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Most prescribed medicines</h2>
+        <div id="medicines"></div>
+      </section>
+    </div>
+
+    <section class="panel">
+      <h2>Recent appointments</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Date</th><th>Patient</th><th>Doctor</th><th>Department</th><th>Type</th><th>Status</th></tr>
+          </thead>
+          <tbody id="appointments"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Pending lab tests</h2>
+      <div id="pendingLabs"></div>
+    </section>
+  </main>
+
+  <footer>Demo page for checking the generated hospital data. The main database work is in the Cypher files.</footer>
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

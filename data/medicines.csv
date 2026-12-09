@@ -1,0 +1,81 @@
+medicine_id,name,category,form,stock,unit_price
+MED001,Paracetamol 250mg,Pain relief,Tablet,411,80
+MED002,Paracetamol 500mg,Pain relief,Tablet,440,80
+MED003,Paracetamol 10mg,Pain relief,Tablet,521,400
+MED004,Paracetamol 20mg,Pain relief,Tablet,231,180
+MED005,Ibuprofen 250mg,Pain relief,Tablet,189,120
+MED006,Ibuprofen 500mg,Pain relief,Tablet,857,180
+MED007,Ibuprofen 10mg,Pain relief,Tablet,368,80
+MED008,Ibuprofen 20mg,Pain relief,Tablet,662,120
+MED009,Amoxicillin 250mg,Antibiotic,Capsule,55,120
+MED010,Amoxicillin 500mg,Antibiotic,Capsule,861,250
+MED011,Amoxicillin 10mg,Antibiotic,Capsule,508,180
+MED012,Amoxicillin 20mg,Antibiotic,Capsule,615,250
+MED013,Azithromycin 250mg,Antibiotic,Tablet,91,35
+MED014,Azithromycin 500mg,Antibiotic,Tablet,229,50
+MED015,Azithromycin 10mg,Antibiotic,Tablet,796,20
+MED016,Azithromycin 20mg,Antibiotic,Tablet,705,180
+MED017,Cetirizine 250mg,Allergy,Tablet,683,120
+MED018,Cetirizine 500mg,Allergy,Tablet,371,20
+MED019,Cetirizine 10mg,Allergy,Tablet,71,250
+MED020,Cetirizine 20mg,Allergy,Tablet,733,180
+MED021,Omeprazole 250mg,Stomach,Capsule,755,180
+MED022,Omeprazole 500mg,Stomach,Capsule,626,20
+MED023,Omeprazole 10mg,Stomach,Capsule,691,400
+MED024,Omeprazole 20mg,Stomach,Capsule,515,250
+MED025,Metformin 250mg,Diabetes,Tablet,887,120
+MED026,Metformin 500mg,Diabetes,Tablet,815,400
+MED027,Metformin 10mg,Diabetes,Tablet,147,35
+MED028,Metformin 20mg,Diabetes,Tablet,281,80
+MED029,Amlodipine 250mg,Blood pressure,Tablet,348,35
+MED030,Amlodipine 500mg,Blood pressure,Tablet,530,180
+MED031,Amlodipine 10mg,Blood pressure,Tablet,688,80
+MED032,Amlodipine 20mg,Blood pressure,Tablet,740,120
+MED033,Losartan 250mg,Blood pressure,Tablet,78,120
+MED034,Losartan 500mg,Blood pressure,Tablet,771,250
+MED035,Losartan 10mg,Blood pressure,Tablet,510,80
+MED036,Losartan 20mg,Blood pressure,Tablet,526,80
+MED037,Atorvastatin 250mg,Cholesterol,Tablet,895,80
+MED038,Atorvastatin 500mg,Cholesterol,Tablet,173,50
+MED039,Atorvastatin 10mg,Cholesterol,Tablet,40,80
+MED040,Atorvastatin 20mg,Cholesterol,Tablet,224,80
+MED041,Salbutamol 250mg,Asthma,Inhaler,591,50
+MED042,Salbutamol 500mg,Asthma,Inhaler,276,120
+MED043,Salbutamol 10mg,Asthma,Inhaler,154,80
+MED044,Salbutamol 20mg,Asthma,Inhaler,90,120
+MED045,Montelukast 250mg,Asthma,Tablet,118,180
+MED046,Montelukast 500mg,Asthma,Tablet,336,50
+MED047,Montelukast 10mg,Asthma,Tablet,548,80
+MED048,Montelukast 20mg,Asthma,Tablet,534,250
+MED049,Vitamin D 250mg,Supplement,Tablet,429,20
+MED050,Vitamin D 500mg,Supplement,Tablet,379,120
+MED051,Vitamin D 10mg,Supplement,Tablet,235,180
+MED052,Vitamin D 20mg,Supplement,Tablet,619,50
+MED053,Iron Supplement 250mg,Supplement,Tablet,381,20
+MED054,Iron Supplement 500mg,Supplement,Tablet,872,20
+MED055,Iron Supplement 10mg,Supplement,Tablet,298,35
+MED056,Iron Supplement 20mg,Supplement,Tablet,139,250
+MED057,ORS 250mg,Hydration,Sachet,883,50
+MED058,ORS 500mg,Hydration,Sachet,296,35
+MED059,ORS 10mg,Hydration,Sachet,536,120
+MED060,ORS 20mg,Hydration,Sachet,626,80
+MED061,Cough Syrup 250mg,Cough,Syrup,141,35
+MED062,Cough Syrup 500mg,Cough,Syrup,108,80
+MED063,Cough Syrup 10mg,Cough,Syrup,612,80
+MED064,Cough Syrup 20mg,Cough,Syrup,756,20
+MED065,Eye Drops 250mg,Eye care,Drops,581,35
+MED066,Eye Drops 500mg,Eye care,Drops,254,35
+MED067,Eye Drops 10mg,Eye care,Drops,312,35
+MED068,Eye Drops 20mg,Eye care,Drops,472,120
+MED069,Ear Drops 250mg,ENT,Drops,897,50
+MED070,Ear Drops 500mg,ENT,Drops,439,35
+MED071,Ear Drops 10mg,ENT,Drops,618,80
+MED072,Ear Drops 20mg,ENT,Drops,276,250
+MED073,Antifungal Cream 250mg,Skin,Cream,189,400
+MED074,Antifungal Cream 500mg,Skin,Cream,285,400
+MED075,Antifungal Cream 10mg,Skin,Cream,297,35
+MED076,Antifungal Cream 20mg,Skin,Cream,265,180
+MED077,Hydrocortisone Cream 250mg,Skin,Cream,892,50
+MED078,Hydrocortisone Cream 500mg,Skin,Cream,294,80
+MED079,Hydrocortisone Cream 10mg,Skin,Cream,128,120
+MED080,Hydrocortisone Cream 20mg,Skin,Cream,174,120

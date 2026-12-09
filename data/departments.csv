@@ -1,0 +1,11 @@
+department_id,name,floor,description
+DEP01,Cardiology,2,Heart and blood pressure cases
+DEP02,Neurology,3,"Brain, nerves and headache cases"
+DEP03,Orthopedics,1,"Bones, joints and fractures"
+DEP04,Pediatrics,2,Children health
+DEP05,Gynecology,3,Women health and pregnancy care
+DEP06,General Medicine,1,"Fever, infection and routine checkups"
+DEP07,Dermatology,2,Skin problems
+DEP08,Ophthalmology,3,Eye checkups and treatment
+DEP09,ENT,2,"Ear, nose and throat"
+DEP10,Emergency,0,Urgent cases and first treatment
